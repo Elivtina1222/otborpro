@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Автоматизация отбора кандидатов: единая очередь откликов, спам-фильтр, дедупликация, скоринг 0–100, задачи рекрутеру и отчёт руководителю.">
+  <title>OtborPRO — автоматизация отбора кандидатов</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" id="brand-mark"></div>
+        <div class="brand-text">
+          <strong>OtborPRO</strong>
+          <span>отбор кандидатов</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#/" data-nav="overview"><span class="nav-icon" data-icon="grid"></span><span>Обзор</span></a>
+        <a href="#/inbox" data-nav="inbox"><span class="nav-icon" data-icon="inbox"></span><span>Входящие</span><span class="nav-badge" id="nav-inbox-badge"></span></a>
+        <a href="#/vacancies" data-nav="vacancies"><span class="nav-icon" data-icon="briefcase"></span><span>Вакансии</span></a>
+        <a href="#/tasks" data-nav="tasks"><span class="nav-icon" data-icon="check"></span><span>Задачи</span><span class="nav-badge" id="nav-tasks-badge"></span></a>
+        <a href="#/report" data-nav="report"><span class="nav-icon" data-icon="chart"></span><span>Отчёт</span></a>
+        <a href="#/settings" data-nav="settings"><span class="nav-icon" data-icon="settings"></span><span>Настройки</span></a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="engine-card" id="engine-card">
+          <div class="engine-dot"></div>
+          <div>
+            <strong>Движок отбора</strong>
+            <span id="engine-mode">Правила + ИИ опционально</span>
+          </div>
+        </div>
+        <div class="save-state" id="save-state">Данные сохраняются локально</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="mobile-menu" aria-label="Меню" data-icon="grid"></button>
+        <a class="topbar-brand" href="#/" aria-label="Логотип компании — на главную">
+          <img class="topbar-logo" src="Logo.jpg" alt="Логотип компании">
+        </a>
+        <div class="topbar-title">
+          <h1 id="page-title">Обзор</h1>
+          <p id="page-subtitle">Пульс отбора кандидатов</p>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <div class="view" id="view"></div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div class="toast-stack" id="toast-root"></div>
+  <div class="loading-overlay" id="loading-overlay" hidden>
+    <div class="loading-card"><div class="spinner"></div><strong id="loading-text">Обрабатываем файл…</strong><span>Извлекаем текст и данные кандидата</span></div>
+  </div>
+
+  <script async src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script async src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/exporter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
