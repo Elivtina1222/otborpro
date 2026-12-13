@@ -24,9 +24,22 @@
 
 ## Скриншоты
 
-![Начальный экран приложения](Снимок%20экрана%20начальный.png)
+<p align="center">
+  <img src="image/otbor_kandidatov_obzor.png" alt="Экран «Обзор»" width="49%">
+  <img src="image/otbor_kandidatov_vxodjachie.png" alt="Экран «Входящие»" width="49%">
+</p>
+<p align="center"><em>Обзор и архив входящих откликов</em></p>
 
-![Конечный экран приложения](Снимок%20экрана%20конечный.png)
+<p align="center">
+  <img src="image/otbor_kandidatov_vakansii.png" alt="Экран «Вакансии»" width="49%">
+  <img src="image/otbor_kandidatov_zadachi_menedcheru.png" alt="Экран «Задачи рекрутёру»" width="49%">
+</p>
+<p align="center"><em>Вакансии и задачи рекрутёру</em></p>
+
+<p align="center">
+  <img src="image/otbor_kandidatov_otchet_rukovoditelu.png" alt="Экран «Отчёт руководителю»" width="98%">
+</p>
+<p align="center"><em>Отчёт руководителю за неделю</em></p>
 
 ## Как проходит отклик
 

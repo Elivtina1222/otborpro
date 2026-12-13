@@ -13,3 +13,6 @@ _docx_extract.html
 
 # Временные файлы
 *.tmp
+
+# Исходные скриншоты в корне (публикуются из image/)
+/otbor_kandidatov_*.png
